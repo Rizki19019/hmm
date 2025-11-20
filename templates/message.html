@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pesan Hari Ini</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+</head>
+
+<body class="has-background-info-light">
+<section class="section">
+  <div class="container">
+
+    <div class="box has-text-centered">
+      <h2 class="title is-5">Pesan Hari Ini ✨</h2>
+      <p class="content">{{ message_today|safe }}</p>
+    </div>
+
+    <h3 class="title is-6 has-text-centered">Mood kamu sekarang gimana?</h3>
+
+    <form action="/choose" method="POST" class="mt-4">
+
+      <button name="mood" value="capek"
+              class="button is-danger is-light is-fullwidth mb-3">
+          Capek banget
+      </button>
+
+      <button name="mood" value="lumayan"
+              class="button is-warning is-light is-fullwidth mb-3">
+          Lumayan lah
+      </button>
+
+      <button name="mood" value="hidup"
+              class="button is-success is-light is-fullwidth">
+          Masih hidup sih 😌
+      </button>
+
+    </form>
+
+  </div>
+</section>
+</body>
+</html>

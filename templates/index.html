@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Halo</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+</head>
+
+<body class="has-background-info-light">
+
+<section class="section">
+  <div class="container has-text-centered">
+
+    <h1 class="title is-3">Halo 👋</h1>
+    <p class="content">Coba klik tombol di bawah👀</p>
+
+    <!-- TOMBOL JAIL -->
+    <a id="btn-jail" 
+       href="/message" 
+       class="button is-link is-fullwidth mt-4">
+        Lihat pesannya
+    </a>
+
+  </div>
+</section>
+
+<script>
+// tombol jail
+const jailBtn = document.getElementById("btn-jail");
+
+let offsetX = 0;
+let offsetY = 0;
+
+function kabur() {
+    offsetX = (Math.random() * 80) - 40;
+    offsetY = (Math.random() * 80) - 40;
+
+    jailBtn.style.transform = `translate(${offsetX}px, ${offsetY}px)`;
+    jailBtn.style.transition = "0.15s";
+}
+
+// Desktop → saat cursor mendekat
+jailBtn.addEventListener("mouseenter", kabur);
+
+// HP → saat disentuh
+jailBtn.addEventListener("touchstart", function(e){
+    e.preventDefault();
+    kabur();
+});
+</script>
+
+</body>
+</html>

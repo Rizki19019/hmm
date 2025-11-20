@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hasil Mood</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+</head>
+
+<body class="has-background-primary-light">
+
+<section class="section">
+  <div class="container has-text-centered">
+
+    <div class="box">
+        <p class="content">{{ mood_text }}</p>
+
+        <figure class="image is-128x128 is-inline-block mt-3">
+            <img src="/static/{{ sticker }}">
+        </figure>
+    </div>
+
+    <div class="notification is-link mt-5">
+      <strong>Kata-kata penyemangat:</strong><br><br>
+      {{ encouragement }}
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>
